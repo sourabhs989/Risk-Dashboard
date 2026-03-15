@@ -1,0 +1,9 @@
+{
+  "month": "2026-02",
+  "overrides": {
+    "NFO:NIFTY2621725500CE:NRML": {
+      "is_hedge": false,
+      "updated_at": "2026-02-14T10:24:42.059484+00:00"
+    }
+  }
+}
